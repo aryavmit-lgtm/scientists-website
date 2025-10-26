@@ -1,0 +1,96 @@
+body {
+  font-family: "Georgia", serif;
+  background-color: #faf5ef;
+  color: #333;
+  margin: 0;
+  padding: 0;
+  line-height: 1.7;
+  scroll-behavior: smooth;
+}
+
+nav {
+  background-color: #e9d8c6;
+  padding: 15px;
+  text-align: center;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+nav a {
+  color: #5a4636;
+  text-decoration: none;
+  margin: 0 20px;
+  font-weight: bold;
+  font-size: 1.1em;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+section {
+  padding: 60px 80px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.home-section {
+  background-color: #f8eee2;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.scientist-section {
+  margin-top: 50px;
+  background-color: #fffaf5;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.left-img {
+  float: left;
+  margin: 0 25px 20px 0;
+  width: 230px;
+  height: auto;
+  border-radius: 15px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+}
+
+h1 {
+  font-size: 2.5em;
+  color: #4a3623;
+}
+
+h2 {
+  font-size: 2em;
+  color: #5c4028;
+}
+
+footer {
+  text-align: center;
+  background-color: #e9d8c6;
+  padding: 15px;
+  margin-top: 60px;
+  border-top: 1px solid #d6bfa5;
+  color: #5a4636;
+  font-style: italic;
+}
+
+@media (max-width: 768px) {
+  .left-img {
+    float: none;
+    display: block;
+    margin: 0 auto 20px auto;
+    width: 80%;
+  }
+
+  section {
+    padding: 40px 25px;
+  }
+
+  h1, h2 {
+    text-align: center;
+  }
+}
